@@ -2,6 +2,10 @@
 
 A comprehensive desktop application for creating bounding box annotations on images, with both GUI and CLI interfaces.
 
+## Screenshot
+
+![Screenshot of current GUI](./images/image-annotation-tool-screenshot.png)
+
 ## ✨ Features
 
 - **Interactive GUI**: Easy-to-use desktop interface for visual annotation
